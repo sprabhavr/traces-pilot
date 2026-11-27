@@ -2,7 +2,7 @@
 
 A small browser-based 3D scene made for my application to the TRACES project (ref. T522-2026), Urban Interaction Lab, TU Darmstadt.
 
-**Live demo:** https://sprabhav.github.io/traces-pilot/ (desktop Chrome, about one minute)
+**Live demo:** https://sprabhavr.github.io/traces-pilot/ (desktop Chrome, about one minute)
 
 ## What happens
 
